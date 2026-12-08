@@ -776,7 +776,7 @@ class PontoTuristicoDAO(BaseDAO):
             total = cursor.fetchone()['total']
 
             sql_ids = f"""
-                SELECT DISTINCT id
+                SELECT DISTINCT id, nome
                 FROM vw_pontos_turisticos
                 WHERE {where_sql}
                 ORDER BY nome ASC
